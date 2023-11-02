@@ -5,7 +5,7 @@ In each sub project (backend/frontend) copy & past `.env.example` to `.env` and 
 `npm i`
 
 ## Database
-`npm run migrate:dev`
+`npm run migrate:dev`  
 `npm run seed`
 
 ## Run app
