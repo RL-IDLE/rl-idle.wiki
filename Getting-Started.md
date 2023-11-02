@@ -23,3 +23,5 @@
 `npm run dev`\
 `http://localhost:3001/`
 
+## Reset in browser
+`Go in dev console. In application delete local storage data or use the function 'reset()`
