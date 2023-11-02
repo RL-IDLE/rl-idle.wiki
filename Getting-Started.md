@@ -17,7 +17,7 @@
 
 ## Run app
 ### Back
-`npm run dev`\
+`npm run dev`
 
 ### Front
 `npm run dev`\
